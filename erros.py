@@ -1,0 +1,2 @@
+class CeasaErro(Exception):
+    pass
